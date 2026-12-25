@@ -4,7 +4,6 @@
 
 My work connects experimental chemical engineering with thermodynamic modelling and industrial process analysis. I am interested in how careful experiments and physically grounded models can improve carbon capture, resource recovery, and energy-intensive processes.
 
-I am seeking PhD opportunities in chemical engineering, with particular interests in **CO₂ mineralisation and waste valorisation**, **hydrogen and cryogenic thermodynamics**, and **industrial decarbonisation**.
 
 [ORCID](https://orcid.org/0009-0000-7195-0087) · [LinkedIn](https://www.linkedin.com/in/abbas-rajaei)
 
